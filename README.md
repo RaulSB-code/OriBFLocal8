@@ -4,7 +4,9 @@ Play Ori and the Blind Forest: Definitive Edition together on one PC, with up to
 
 **Preview 5 is an early test build.** Back up your saves or start a separate test run. Progress through the entire story, advanced abilities and all controller combinations still needs testing.
 
-[Download the preview](https://github.com/RaulSB-code/OriBFLocal8/releases) · [Report a bug](https://github.com/RaulSB-code/OriBFLocal8/issues)
+[Download the preview](https://github.com/RaulSB-code/OriBFLocal8/releases) · [Nexus Mods](https://www.nexusmods.com/oriandtheblindforest/mods/28) · [Report a bug](https://github.com/RaulSB-code/OriBFLocal8/issues)
+
+[Gameplay and menu screenshots](https://www.nexusmods.com/oriandtheblindforest/mods/28?tab=images)
 
 ## What it adds
 
