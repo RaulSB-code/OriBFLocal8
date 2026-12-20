@@ -2,9 +2,9 @@
 
 Play Ori and the Blind Forest: Definitive Edition together on one PC, with up to eight local players. The mod is designed for couch co-op with a shared camera and a single campaign.
 
-**Preview 5 is an early test build.** Back up your saves or start a separate test run. Progress through the entire story, advanced abilities and all controller combinations still needs testing.
+**Preview 12 is the current public test build.** This update addresses important campaign progression and recovery bugs. Back up your saves or start a separate test run. Full campaign progression, advanced abilities and controller combinations still need testing.
 
-[Download the preview](https://github.com/RaulSB-code/OriBFLocal8/releases) · [Nexus Mods](https://www.nexusmods.com/oriandtheblindforest/mods/28) · [Report a bug](https://github.com/RaulSB-code/OriBFLocal8/issues)
+[Download the preview](https://github.com/RaulSB-code/OriBFLocal8/releases/tag/v0.1.0-preview12) · [Nexus Mods](https://www.nexusmods.com/oriandtheblindforest/mods/28) · [Report a bug](https://github.com/RaulSB-code/OriBFLocal8/issues)
 
 [Gameplay and menu screenshots](https://www.nexusmods.com/oriandtheblindforest/mods/28?tab=images)
 
@@ -13,8 +13,10 @@ Play Ori and the Blind Forest: Definitive Edition together on one PC, with up to
 - Dynamic shared camera, individual Ori colors and native-style health and energy HUDs.
 - Controllers and three customizable shared-keyboard layouts.
 - Separate skill-tree choices and points for each player, with markers in the original tree.
-- Shared pickups and adjustable enemy damage scaling.
-- Revivals, offscreen recovery and a manual rescue that costs up to one energy cell and has a 15-second cooldown.
+- Shared pickups, individual Soul Link creation and adjustable enemy damage scaling.
+- Guest-triggered campaign events, protected cinematic transitions and recovery of interrupted events when a verified native continuation exists.
+- An optional minimap during gameplay with player markers.
+- Revivals, directional offscreen warnings with a five-second countdown and a manual rescue that costs up to one energy cell and has a 15-second cooldown.
 - English and Spanish mod menus. Other game languages use English.
 
 ## Compatibility
@@ -52,13 +54,17 @@ To uninstall, close the game and remove `BepInEx/plugins/OriBFLocal8`. The ZIP i
 | F9 | Join the first free device |
 | F10 | Remove a guest |
 | F7 | Regroup at P1 |
+| Ctrl+F7 | Attempt recovery of an interrupted native story event |
+| Q or M / L3 (P1) | Minimap, when bindings are available |
+| Select (guest controller) | Minimap |
+| Hold B (guest controller) | Create a Soul Link on safe ground |
 | Hold R3 | Rescue toward a nearby teammate on safe ground |
 
-P1 starts with keyboard and mouse. Assign a controller to P1 through F8 if desired. Keyboard rescue defaults are V for P1, Num 1 for layout A, P for layout B and Insert for layout C. Guest keyboard bindings are editable in F8. XInput supports four controller devices; the experimental WinMM backend supports more, depending on your hardware.
+P1 starts with keyboard and mouse. Assign a controller to P1 through F8 if desired. Keyboard rescue defaults are V for P1, Num 1 for layout A, P for layout B and Insert for layout C. Guest keyboard bindings are editable in F8, which displays the actual rescue, map and Soul Link assignments. XInput supports four controller devices; the experimental WinMM backend supports more, depending on your hardware.
 
 ## Feedback
 
-If something breaks, tell us where it happened, how many players were in the session, what they were doing, and which version of the mod you used. Include `BepInEx/LogOutput.log` if possible, after reviewing it for private information. Preview 5 passed 95 automated in-game checks using injected controls, including group revival, the skill tree and rescue. Real controller and campaign testing is ongoing.
+If something breaks, tell us where it happened, how many players were in the session, what they were doing, and which version of the mod you used. Include `BepInEx/LogOutput.log` if possible, after reviewing it for private information. Preview 12 passed 13 automated checks in Unity, including a recreated altar sequence with P1 down, transfer of a quest item, native worm detection of a living guest and a Soul Link reviving P2. Full campaign scenes and recovery of older interrupted saves still need manual playtesting.
 
 ## Credits
 
